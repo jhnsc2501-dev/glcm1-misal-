@@ -1,0 +1,11 @@
+streamlit
+numpy
+opencv-python-headless
+scikit-image
+scikit-learn
+pandas
+plotly
+Pillow
+feedparser
+requests
+openpyxl
